@@ -1,0 +1,10 @@
+build/
+Drivers/
+*.elf
+*.hex
+*.bin
+*.map
+*.su
+*.d
+.vscode/.browse.c_cpp.db*
+.vscode/ipch/
